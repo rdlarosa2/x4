@@ -1,4 +1,4 @@
-<mxfile host="app.diagrams.net" pages="25">
+<mxfile host="app.diagrams.net" pages="26">
   <diagram name="InversionVirtual-Arquitectura" id="0GqQCN_IWlwztUpSaIPY">
     <mxGraphModel dx="2053" dy="1047" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
@@ -6149,6 +6149,50 @@
         </mxCell>
         <mxCell id="WH_3O32HGeomUfkGyPJb-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;Origen&amp;gt;" vertex="1">
           <mxGeometry height="30" width="60" x="150" y="273" as="geometry" />
+        </mxCell>
+        <mxCell id="mVmNdPdtY_HZZMG4rNEW-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;Destino&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="550" y="266" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="48o3JIhPA4zeSqvJnKJ0" name="DNS-Record">
+    <mxGraphModel dx="733" dy="463" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Windows-Bastion" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-2" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="sonar.apps.bancolombia.com" vertex="1">
+          <mxGeometry height="60" width="190" x="480" y="114" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-3" parent="1" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#e51400;fontColor=#ffffff;strokeColor=#B20000;" value="" vertex="1">
+          <mxGeometry height="130" width="10" x="330" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-4" edge="1" parent="1" source="9qjYa-GbFH7qCJzPRlZ_-1" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="9qjYa-GbFH7qCJzPRlZ_-2" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="320" y="184" as="sourcePoint" />
+            <mxPoint x="370" y="134" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="IP:&amp;nbsp;10.36.180.150" vertex="1">
+          <mxGeometry height="30" width="130" x="50" y="84" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-6" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="IP:&amp;nbsp;10.103.82.125" vertex="1">
+          <mxGeometry height="30" width="100" x="480" y="77" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="PROD" vertex="1">
+          <mxGeometry height="30" width="60" x="490" y="184" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-8" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="DEV &amp;amp; QA" vertex="1">
+          <mxGeometry height="30" width="60" x="85" y="194" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;Origen&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="80" y="47" as="geometry" />
+        </mxCell>
+        <mxCell id="9qjYa-GbFH7qCJzPRlZ_-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&amp;lt;Destino&amp;gt;" vertex="1">
+          <mxGeometry height="30" width="60" x="480" y="40" as="geometry" />
         </mxCell>
       </root>
     </mxGraphModel>
