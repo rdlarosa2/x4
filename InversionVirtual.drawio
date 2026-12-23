@@ -6116,15 +6116,57 @@
     </mxGraphModel>
   </diagram>
   <diagram id="yqhQy8medaF102RbV9Y1" name="ReglaFW">
-    <mxGraphModel dx="1373" dy="743" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="1527" dy="2084" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="Zakeizipy4tAbPWqhUU9-1" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Imagen&lt;/b&gt;: http://public.ecr.aws/aws-appconfig/aws-appconfig-agent" vertex="1">
-          <mxGeometry height="30" width="430" x="40" y="40" as="geometry" />
-        </mxCell>
         <mxCell id="Zakeizipy4tAbPWqhUU9-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Tag&lt;/b&gt;: &lt;span&gt;2.0.262684&lt;/span&gt;" vertex="1">
-          <mxGeometry height="30" width="430" x="40" y="70" as="geometry" />
+          <mxGeometry height="30" width="430" x="20" y="-30" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="&lt;b&gt;Imagen&lt;/b&gt;: http://public.ecr.aws/aws-appconfig/aws-appconfig-agent" vertex="1">
+          <mxGeometry height="30" width="430" x="20" y="-60" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-7" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="135" width="410" x="20" y="25" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-3" parent="Zakeizipy4tAbPWqhUU9-7" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="" vertex="1">
+          <mxGeometry height="135" width="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-4" parent="Zakeizipy4tAbPWqhUU9-7" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;text-align: left;&quot;&gt;aws-appconfig-agent&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;tag: 2.0.262684&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="160" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-6" parent="Zakeizipy4tAbPWqhUU9-7" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="public.ecr.aws" vertex="1">
+          <mxGeometry height="30" width="100" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-8" connectable="0" parent="1" style="group" value="" vertex="1">
+          <mxGeometry height="135" width="410" x="490" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-9" parent="Zakeizipy4tAbPWqhUU9-8" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#d5e8d4;strokeColor=#82b366;" value="" vertex="1">
+          <mxGeometry height="135" width="410" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-10" parent="Zakeizipy4tAbPWqhUU9-8" style="ellipse;whiteSpace=wrap;html=1;shapeInside=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="&lt;span style=&quot;text-align: left;&quot;&gt;aws-appconfig-agent&lt;/span&gt;&lt;div&gt;&lt;span style=&quot;text-align: left;&quot;&gt;tag: 2.0.262684&lt;/span&gt;&lt;span style=&quot;text-align: left;&quot;&gt;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="80" width="160" x="160" y="45" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-11" parent="Zakeizipy4tAbPWqhUU9-8" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="artifactory-banco" vertex="1">
+          <mxGeometry height="30" width="180" x="10" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proyecto2" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="690" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-13" edge="1" parent="1" source="Zakeizipy4tAbPWqhUU9-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Zakeizipy4tAbPWqhUU9-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="390" y="380" as="sourcePoint" />
+            <mxPoint x="660" y="560" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-14" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Proyecto1" vertex="1">
+          <mxGeometry height="60" width="120" x="70" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="Zakeizipy4tAbPWqhUU9-15" edge="1" parent="1" source="Zakeizipy4tAbPWqhUU9-4" style="endArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0.5;entryY=0;entryDx=0;entryDy=0;exitX=0.316;exitY=0.922;exitDx=0;exitDy=0;exitPerimeter=0;" target="Zakeizipy4tAbPWqhUU9-14" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="260" y="440" as="sourcePoint" />
+            <mxPoint x="270" y="980" as="targetPoint" />
+          </mxGeometry>
         </mxCell>
       </root>
     </mxGraphModel>
